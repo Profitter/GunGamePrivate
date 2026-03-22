@@ -1,0 +1,10 @@
+{
+  "name": "ExampleModName",
+  "author": "That would be You",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "Example description",
+  "dependencies": [
+        "Kodeman-GunGame-1.0.0"
+    ]
+}

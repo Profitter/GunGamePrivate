@@ -1,0 +1,319 @@
+{
+  "WeaponPoolType": "Advanced",
+  "Description": "TEST GunGameMode Map by rx98",
+  "EnemyProgressionType": 0,
+  "Enemies": [
+    {
+      "EnemyName": 0,
+      "EnemyNameString": "M_MercWiener_SpecOps",
+      "Value": 0
+    },
+    {
+      "EnemyName": 0,
+      "EnemyNameString": "M_MercWiener_SpecOps",
+      "Value": 0
+    },
+    {
+      "EnemyName": 0,
+      "EnemyNameString": "M_MercWiener_SpecOps",
+      "Value": 0
+    },
+    {
+      "EnemyName": 0,
+      "EnemyNameString": "M_MercWiener_SpecOps",
+      "Value": 0
+    },
+    {
+      "EnemyName": 0,
+      "EnemyNameString": "M_MercWiener_Markswiener",
+      "Value": 0
+    },
+    {
+      "EnemyName": 0,
+      "EnemyNameString": "M_MercWiener_Markswiener",
+      "Value": 0
+    },
+    {
+      "EnemyName": 0,
+      "EnemyNameString": "M_MercWiener_Heavy",
+      "Value": 0
+    },
+    {
+      "EnemyName": 0,
+      "EnemyNameString": "M_MercWiener_Heavy",
+      "Value": 0
+    }
+  ],
+  "Guns": [
+    {
+      "GunName": "HoneyBadger",
+      "MagName": null,
+      "MagNames": [
+        "MagazineHoneyBadger20rnds"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "HoneyBadger",
+      "MagName": null,
+      "MagNames": [
+        "MagazineHoneyBadger20rnds"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "M1911Longflop",
+      "MagName": null,
+      "MagNames": [
+        "MagazineDefender45",
+        "MagazineM1911",
+        "MagazineM1911Dillinger",
+        "MagazineM1911Tactical",
+        "MagazineM1911OG",
+        "MagazineM1911Stamped",
+        "MagazineDeLisleCarbine"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_AerialDenier",
+      "MagName": null,
+      "MagNames": [
+        "MF_AerialDenier_Magazine"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_AllRounder",
+      "MagName": null,
+      "MagNames": [
+        "MF_AllRounder_Magazine",
+        "MF_Clip_AllRounder"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_Backfield",
+      "MagName": null,
+      "MagNames": [
+        "MF_Pistol_Magazine",
+        "MF_Pistol_Magazine_Extended"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_BigBoomer",
+      "MagName": null,
+      "MagNames": [
+        "2Gauge_TripleHit"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_BushrangersBoon",
+      "MagName": null,
+      "MagNames": [
+        "MF_SMG_Drum",
+        "MF_SMG_Magazine"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_Duckhunter",
+      "MagName": null,
+      "MagNames": [
+        "Cartridge13GaugeBleeder",
+        "Cartridge13GaugeBlooper",
+        "Cartridge13GaugeBuck",
+        "Cartridge13GaugeMoonshot",
+        "Cartridge13GaugeSlugger"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_FireWalker",
+      "MagName": null,
+      "MagNames": [
+        "MF_Firewalker_Magazine"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_GrenadeLauncher",
+      "MagName": null,
+      "MagNames": [
+        "42mmDemonade"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_Minigun",
+      "MagName": null,
+      "MagNames": [
+        "MF_Minigun_Magazine"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_OlReliable",
+      "MagName": null,
+      "MagNames": [
+        "7Gauge_Buck",
+        "7Gauge_Slug",
+        "7Gauge_TripleHit"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_Pistol",
+      "MagName": null,
+      "MagNames": [
+        "MF_Pistol_Magazine",
+        "MF_Pistol_Magazine_Extended"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_RocketLauncher",
+      "MagName": null,
+      "MagNames": [
+        "Cartridge_RPGMF_Rocket_CannedMeat",
+        "RPGMF_Classic",
+        "Cartridge_RPGMF_Rocket_RockIt",
+        "Cartridge_RPGMF_Rocket_RocketPop",
+        "Cartridge_RPGMF_Rocket_ToTheMoon",
+        "Cartridge_RPGMF_Rocket_WrongAmmo"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_Rosie",
+      "MagName": null,
+      "MagNames": [
+        "MF_Rosie_Drum",
+        "MF_Rosie_Magazine"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_Scattergun",
+      "MagName": null,
+      "MagNames": [
+        "Cartridge13GaugeBleeder",
+        "Cartridge13GaugeBlooper",
+        "Cartridge13GaugeBuck",
+        "Cartridge13GaugeMoonshot",
+        "Cartridge13GaugeSlugger"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_Shotgun",
+      "MagName": null,
+      "MagNames": [
+        "7Gauge_Buck",
+        "7Gauge_Slug",
+        "7Gauge_TripleHit"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_SnagSnager",
+      "MagName": null,
+      "MagNames": [
+        "18x50mmPackawhallop_Barbie",
+        "18x50mmPackawhallop_Drongo",
+        "18x50mmPackawhallop_FMJ",
+        "18x50mmPackawhallop_Gobsmacka"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_SniperRifle",
+      "MagName": null,
+      "MagNames": [
+        "18x50mmPackawhallop_Barbie",
+        "18x50mmPackawhallop_Drongo",
+        "18x50mmPackawhallop_FMJ",
+        "18x50mmPackawhallop_Gobsmacka"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_SoundCheck",
+      "MagName": null,
+      "MagNames": [
+        "MF_SoundCheck_Magazine"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_Submachinegun",
+      "MagName": null,
+      "MagNames": [
+        "MF_SMG_Drum",
+        "MF_SMG_Magazine"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_Syringegun",
+      "MagName": null,
+      "MagNames": [
+        "MF_Syringegun_Magazine"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "MF_TheLastBit",
+      "MagName": null,
+      "MagNames": [
+        "18x50mmPackawhallop_Barbie",
+        "18x50mmPackawhallop_Drongo",
+        "18x50mmPackawhallop_FMJ",
+        "18x50mmPackawhallop_Gobsmacka"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    },
+    {
+      "GunName": "TripleRegret",
+      "MagName": null,
+      "MagNames": [
+        "50BMGCartridgeAP",
+        "50BMGCartridgeAPIncendiary",
+        "50BMGCartridgeFMJ",
+        "50BMGCartridgeIncendiary",
+        "50BMGCartridgeMk211",
+        "50BMGCartridgeTracer"
+      ],
+      "CategoryID": 0,
+      "Extra": null
+    }
+  ],
+  "Name": "TEST",
+  "OrderType": 1
+}
